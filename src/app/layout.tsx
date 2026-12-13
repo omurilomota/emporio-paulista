@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   description:
     "Restaurante Empório Paulista, Rua das Acácias, 120 — Junqueirópolis/SP. Refeições por quilo, self-service e marmitex. Almoço todos os dias das 11h às 14h, jantar de segunda a sexta das 18h às 21h. Entrega sem taxa.",
   applicationName: "Empório Paulista",
+  robots: { index: false, follow: false },
   openGraph: {
     title: "Empório Paulista — Sabor que reúne, tradição que encanta",
     description: "Comida caseira em Junqueirópolis/SP. Monte sua marmitex e peça sem taxa de entrega.",
